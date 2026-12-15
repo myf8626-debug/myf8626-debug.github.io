@@ -49,3 +49,31 @@ body {font-family:"Helvetica Neue",Helvetica,Arial,"PingFang SC","Microsoft YaHe
   .answers summary span {font-size:12px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.detail-section .process,.detail-section .case-shot {margin:18px 0}
+.process {border:1px solid #c8cedd;border-radius:14px;background:white;overflow:hidden}
+.process figcaption,.case-shot figcaption {line-height:1.65;font-size:13px;color:#505665}
+.process figcaption {border-top:1px solid #dde1ed;padding:12px 18px}
+.duplex-timeline {max-width:590px;padding:12px 4px;margin:auto}
+.duplex-timeline svg {display:block;width:100%}
+.audit-flow {max-width:540px;margin:auto;padding:22px 16px;color:#002fa7}
+.source-pair {display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.source-pair span,.audit-step {padding:9px 14px;border:1px solid #bdcaee;border-radius:8px;font-size:15px}
+.source-pair span {background:#f3f6ff;text-align:center}
+.join {display:block;width:100%;height:23px}
+.audit-step {position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 18px;border-color:#cbd0dd;color:#161b29}
+.audit-step small {font-size:14px;color:#485063}
+.audit-step+.audit-step {margin-top:20px}
+.audit-step+.audit-step::before {content:"";position:absolute;bottom:100%;height:21px;width:1px;left:50%;background:#002fa7}
+.audit-step.review {background:#eef3ff;color:#002fa7;border-color:#002fa7}
+.case-gallery {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.detail .case-shot .image-link {margin:0 0 9px}
+.detail .case-gallery .image-link {display:grid;place-items:center;width:100%;height:212px;padding:8px;border:1px solid #d3d7e1;background:white;border-radius:10px;overflow:hidden}
+.case-gallery .image-link img {height:100%;max-height:194px;object-fit:contain;border:0;border-radius:0}
+.detail .case-gallery .image-link:hover {border-color:#002fa7}
+@media(max-width:680px){
+ .case-gallery {display:block}
+ .detail .case-gallery .image-link {height:auto}
+ .case-gallery .image-link img {max-height:350px;height:auto}
+ .audit-step {flex-direction:column}
+}

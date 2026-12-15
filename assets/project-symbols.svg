@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#16213d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+  <symbol id="stack" viewBox="0 0 48 48">
+    <path d="M3 30 24 20l21 10-21 11Z" fill="#ceddff"/>
+    <path d="M3 23 24 13l21 10-21 11Z" fill="#fff"/>
+    <path d="M3 16 24 6l21 10-21 11Z" fill="#f2f6ff"/>
+    <path d="m14 16 10-5 10 5-10 5z" fill="#002fa7" stroke="#002fa7"/>
+  </symbol>
+  <symbol id="doc" viewBox="0 0 48 48">
+    <path d="M8 6h21l8 8v28H8Z" fill="#f2f6ff"/>
+    <path d="M29 6v9h8M14 20h16m-16 6h9m-9 6h5"/>
+    <circle cx="34" cy="33" r="10" fill="#002fa7" stroke="#002fa7"/>
+    <path d="m29 33 3 3 6-6" stroke="white" stroke-width="2"/>
+  </symbol>
+  <symbol id="cloud" viewBox="0 0 48 48">
+    <path d="M16 33h-3a9 9 0 0 1-1-18 13 13 0 0 1 25 2 8 8 0 0 1 0 16h-5" fill="#e5edff"/>
+    <path d="m16 30 8-8 8 8m-8-8v20" stroke-width="2.7" stroke="#002fa7"/>
+  </symbol>
+</svg>

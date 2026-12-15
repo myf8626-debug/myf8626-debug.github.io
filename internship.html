@@ -14,7 +14,7 @@
     />
     <link rel="icon" href="assets/favicon.svg" />
     <link rel="stylesheet" href="portfolio.css?v=20261112" />
-    <link rel="stylesheet" href="cases.css?v=261215a" />
+    <link rel="stylesheet" href="cases.css?v=261215c" />
   </head>
   <body>
     <a class="skip" href="#main">跳到主要内容</a>
@@ -43,19 +43,16 @@
             我提出用 AI 辅助核对数据，再用 Codex
             开发和迭代，把检查过程整理为“规则检查 → 异常记录 → 人工复核”。
           </p>
-          <ol>
-            <li>
-              <strong>规则检查：</strong
-              >按已有业务口径检查字段与来源之间的一致性。
-            </li>
-            <li>
-              <strong>异常记录：</strong>把检查发现的问题记录下来，供后续核对。
-            </li>
-            <li>
-              <strong>人工复核：</strong
-              >对口径冲突或模型缺少依据的情况保留人工判定，不直接用模型回答替代审核结果。
-            </li>
-          </ol>
+          <figure class="process">
+            <div class="audit-flow">
+              <div class="source-pair"><span>来源 A</span><span>来源 B</span></div>
+              <svg class="join" viewBox="0 0 300 24" aria-hidden="true" preserveAspectRatio="none"><path d="M75 0v10h150V0M150 10v14" stroke="currentColor" fill="none"/></svg>
+              <div class="audit-step"><strong>规则检查</strong><small>核对字段含义、取值与业务口径</small></div>
+              <div class="audit-step"><strong>异常记录</strong><small>标出差异，保留两边的来源依据</small></div>
+              <div class="audit-step review"><strong>人工复核</strong><small>判断来源冲突或依据不足的记录</small></div>
+            </div>
+            <figcaption>跨源校验流程示意图 · 来源 A、B 代表同一字段的两个数据来源。</figcaption>
+          </figure>
         </section>
         <section class="detail-section">
           <h2>怎么判断该改哪里</h2>

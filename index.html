@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#f7f7f8">
   <link rel="canonical" href="https://myf8626-debug.github.io/">
   <link rel="icon" href="assets/favicon.svg">
-  <link rel="stylesheet" href="overview.css?v=261215b">
+  <link rel="stylesheet" href="overview.css?v=261215c">
   <script defer src="overview.js?v=261215a"></script>
 </head>
 <body>
@@ -39,7 +39,6 @@
           </div>
           <p class="school">郑州轻工业大学 · 软件工程本科</p>
           <a class="current" id="brief-work" href="zhongqiang.html">北京中强智联科技 · AI 研发实习<svg class="icon"><use href="#arrow"/></svg></a>
-          <p class="statement">我做 AI 检索和语音交互，也写评测工具，找出模型在哪一步出错。</p>
           <img class="city" src="assets/zhengzhou.svg" alt="郑州天际线插画" width="360" height="96">
           <div class="actions">
             <a href="https://github.com/myf8626-debug"><svg class="icon"><use href="#github"/></svg>GitHub</a>
@@ -61,7 +60,7 @@
         <a class="panel feature" id="poetry" href="poetry.html">
           <div class="eyeline">Vue 3 · Spring Boot · SenseVoice<svg class="icon"><use href="#arrow"/></svg></div>
           <h2>智启诗韵</h2>
-          <p>古诗词学习平台。我负责小书童的语音对话和角色交互，让用户能开口问诗、听回答，随时停止对话。</p>
+          <p>我负责古诗词学习平台的小书童语音交互，支持语音提问、朗读和随时停止播放。</p>
           <div class="landscape"><img src="assets/poetry-preview.webp" width="920" height="638" alt="智启诗韵的山水界面与小书童对话窗口"></div>
           <div class="tail"><span>团队项目 · 语音交互</span><strong>看交互细节</strong></div>
         </a>
@@ -71,13 +70,23 @@
         <div class="jobs">
           <a id="zhongqiang" class="panel job" href="zhongqiang.html">
             <div class="eyeline">2026.11 – 2027.01（预计） · AI 研发实习生<svg class="icon"><use href="#arrow"/></svg></div>
-            <h3>北京中强智联科技</h3>
-            <p>用 Python 开发语音预标与对分工具，参与大模型评测平台开发。</p>
+            <div class="job-body">
+              <div>
+                <h3>北京中强智联科技</h3>
+                <p>基于 Python 开发全双工语音预标注与自动对分工具，参与大模型评测平台二次开发。</p>
+              </div>
+              <img src="assets/duplex.svg" width="164" height="86" alt="">
+            </div>
           </a>
           <a id="internship" class="panel job" href="internship.html">
             <div class="eyeline">2026.02 – 04 · 数据中台实习生<svg class="icon"><use href="#arrow"/></svg></div>
-            <h3>上海潮向信息科技</h3>
-            <p>搭建 AI 辅助审查流程，标出商品和门店数据中的来源冲突，交给人工复核。</p>
+            <div class="job-body">
+              <div>
+                <h3>上海潮向信息科技</h3>
+                <p>搭建 AI 辅助审查流程，标出商品和门店数据中的来源冲突，交给人工复核。</p>
+              </div>
+              <img src="assets/source-check.svg" width="164" height="86" alt="">
+            </div>
           </a>
         </div>
       </section>
@@ -86,10 +95,12 @@
         <div class="others">
           <a class="panel item" id="anything" href="anythingllm.html">
             <div class="eyeline">React · pgvector<svg class="icon"><use href="#arrow"/></svg></div>
+            <svg class="project-symbol" aria-hidden="true" viewBox="0 0 48 48"><use href="assets/project-symbols.svg#stack"/></svg>
             <h3>AnythingLLM</h3><p>对比召回和重排结果</p>
           </a>
           <a class="panel item" id="thesis" href="work.html#case-thesis">
             <div class="eyeline">Python · XML<svg class="icon"><use href="#arrow"/></svg></div>
+            <svg class="project-symbol" aria-hidden="true" viewBox="0 0 48 48"><use href="assets/project-symbols.svg#doc"/></svg>
             <h3>draft-thesis-docx</h3><p>检查论文模板与引用</p>
           </a>
           <a class="panel item" id="greenmate" href="greenmate.html">
@@ -99,6 +110,7 @@
           </a>
           <a class="panel item" id="cloud" href="work.html#case-cloud">
             <div class="eyeline">Vue 3<svg class="icon"><use href="#arrow"/></svg></div>
+            <svg class="project-symbol" aria-hidden="true" viewBox="0 0 48 48"><use href="assets/project-symbols.svg#cloud"/></svg>
             <h3>云栈 · 智能云盘</h3><p>文件上传与状态反馈</p>
           </a>
           <a class="panel item" id="practice" href="hackathon.html">

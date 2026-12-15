@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://myf8626-debug.github.io/zhongqiang.html">
   <link rel="icon" href="assets/favicon.svg">
   <link rel="stylesheet" href="portfolio.css?v=20261112">
-  <link rel="stylesheet" href="cases.css?v=261215a">
+  <link rel="stylesheet" href="cases.css?v=261215c">
 </head>
 <body>
   <a href="#main" class="skip">跳到主要内容</a>
@@ -31,6 +31,24 @@
       </section>
       <section class="detail-section">
         <h2>把打断前后的两段语音对上</h2>
+        <figure class="process">
+          <div class="duplex-timeline">
+            <svg viewBox="0 0 312 140" role="img" aria-label="语音对齐示意，用户开口后与助手的语音短暂重叠，随后助手停止朗读">
+              <rect x="142" y="29" width="42" height="84" rx="3" fill="#e1eaff"/>
+              <path d="M16 51h280M16 94h280" stroke="#c3c9d8"/>
+              <path d="M16 50v2M23 49v4M30 46v10M37 47v8M44 43v16M51 38v26M58 44v14M65 46v10M72 42v18M79 46v10M86 40v22M93 37v28M100 44v14M107 49v4M114 50v2M121 50v2M128 48v6M135 45v12M142 43v16M149 46v10M156 48v6M163 44v14M170 46v10M177 42v18M184 47v8M191 50v2M198 50v2M205 50v2M212 50v2M219 50v2M226 49v4M233 50v2M240 50v2M247 50v2M254 50v2M261 50v2M268 50v2M275 50v2M282 50v2M289 50v2M296 50v2" stroke="#002fa7" stroke-width="3.7" stroke-linecap="round"/>
+              <path d="M16 93v2M23 93v2M30 93v2M37 92v4M44 93v2M51 93v2M58 93v2M65 93v2M72 93v2M79 93v2M86 93v2M93 93v2M100 93v2M107 93v2M114 92v4M121 93v2M128 93v2M135 93v2M142 92v4M149 89v10M156 85v18M163 88v12M170 84v20M177 82v24M184 90v8M191 91v6M198 92v4M205 86v16M212 83v22M219 88v12M226 81v26M233 86v16M240 90v8M247 91v6M254 88v12M261 87v14M268 85v18M275 90v8M282 92v4M289 93v2M296 93v2" stroke="#172039" stroke-width="3.7" stroke-linecap="round"/>
+              <path d="M142 22v91M184 29v89" stroke="#002fa7" stroke-dasharray="3 2"/>
+              <g font-size="12">
+                <text x="14" y="17" fill="#002fa7">助手语音</text>
+                <text x="14" y="83" fill="#172039">用户语音</text>
+                <text x="142" y="17" text-anchor="middle" fill="#002fa7">用户开口</text>
+                <text x="184" y="132" text-anchor="middle" fill="#002fa7">助手停止朗读</text>
+              </g>
+            </svg>
+          </div>
+          <figcaption>双轨对齐示意图 · 浅蓝区域表示双方同时说话的时段，波形仅用于说明时间关系。</figcaption>
+        </figure>
         <p>我用 Python 和 FFmpeg 处理双轨录音，结合 ONNX Runtime 推理和声纹特征，按会话建立用户与助手的话轮对应关系。这样，核对打断位置时就能回到对应的语音片段。</p>
         <p>针对语音合成（TTS）截止字定位，我将识别文本和音频时间戳对齐，开发预标、盲测和自动对分脚本。比对结束后，逐项查看预标与参考答案的差异，分析话轮映射或截止字定位中的错误。</p>
       </section>

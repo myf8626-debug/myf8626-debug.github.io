@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 86" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>双来源数据校验示意</title>
+  <rect x="1" y="6" width="162" height="74" rx="9" fill="#f7f9ff" stroke="#c4cfed"/>
+  <g stroke="#1c2335" stroke-width="1.5">
+    <rect x="14" y="17" width="56" height="52" rx="5" fill="#fff"/>
+    <rect x="94" y="17" width="56" height="52" rx="5" fill="#fff"/>
+    <path d="M14 29h56m24 0h56"/>
+    <path d="M21 23h10m70 0h10" stroke="#002fa7" stroke-width="3"/>
+    <path d="M21 37h34m-34 7h24m-24 16h36m44-23h34m-34 7h34m-34 16h36" stroke="#98a3be" />
+    <path d="M20 52h44m36 0h44" stroke="#c9d9ff" stroke-width="6"/>
+    <path d="M21 52h11m5 0h14m54 0h10m6 0h5m6 0h9" stroke="#002fa7"/>
+  </g>
+  <path d="M93 52l13 13" stroke="#17296c" stroke-width="6"/>
+  <circle cx="82" cy="41" r="17" stroke="#002fa7" stroke-width="2.8" fill="#fff"/>
+  <path d="m75 41 5 5 9-10" stroke="#002fa7" stroke-width="3"/>
+</svg>

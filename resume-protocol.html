@@ -15,7 +15,7 @@
     />
     <link rel="icon" href="assets/favicon.svg" />
     <link rel="stylesheet" href="portfolio.css?v=20261112" />
-    <link rel="stylesheet" href="cases.css?v=261215a" />
+    <link rel="stylesheet" href="cases.css?v=261215c" />
     <script defer src="portfolio.js?v=20261112"></script>
   </head>
   <body>
@@ -86,23 +86,30 @@
           </p>
         </section>
         <section class="detail-section">
-          <h2>从依据到修改，补上可操作的流程</h2>
+          <h2>从岗位截图到简历导出</h2>
           <p>
-            选择一条经历 → 查看修改差异 → 确认或放弃 → 对照岗位要求与证据 →
-            保存版本 → 导出。JD 截图先经本地 OCR 提取并由用户确认，再进入分析。
+            以下是本地合成样例的运行截图，点击可看原图。
           </p>
-          <a
-            class="image-link"
-            href="assets/resume-review-requirements.png"
-            data-image
-            aria-label="放大：岗位要求与候选人证据对照"
-            ><img
-              src="assets/resume-review-requirements.png"
-              alt="岗位要求与候选人证据对照"
-              width="513"
-              height="571"
-              loading="lazy"
-          /></a>
+          <div class="case-gallery">
+            <figure class="case-shot">
+              <a class="image-link" href="assets/resume-jd-ocr.png" data-image aria-label="放大岗位截图识别结果">
+                <img src="assets/resume-jd-ocr.png" alt="岗位截图的 OCR 识别结果，等待用户确认" width="567" height="420" loading="lazy">
+              </a>
+              <figcaption>读取岗位截图后，先校对识别文字。</figcaption>
+            </figure>
+            <figure class="case-shot">
+              <a class="image-link" href="assets/resume-review-requirements.png" data-image aria-label="放大岗位要求与候选人证据对照">
+                <img src="assets/resume-review-requirements.png" alt="逐条对照岗位要求与候选人的材料" width="513" height="571" loading="lazy">
+              </a>
+              <figcaption>对照岗位要求，区分已有经历和证据缺口。</figcaption>
+            </figure>
+            <figure class="case-shot">
+              <a class="image-link" href="assets/resume-style-diff.png" data-image aria-label="放大保留原样式的文档修改界面">
+                <img src="assets/resume-style-diff.png" alt="原样式 DOCX 保存前的文本差异与预览入口" width="567" height="348" loading="lazy">
+              </a>
+              <figcaption>对照原稿和修改稿，预览后再另存 DOCX。</figcaption>
+            </figure>
+          </div>
           <p>
             检索使用本地 E5 生成的 384 维向量，在 SQLite
             中做精确余弦计算，并与关键词结果融合；没有使用 ANN
