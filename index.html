@@ -8,8 +8,8 @@
   <meta name="theme-color" content="#f7f7f8">
   <link rel="canonical" href="https://myf8626-debug.github.io/">
   <link rel="icon" href="assets/favicon.svg">
-  <link rel="stylesheet" href="overview.css?v=261215c">
-  <script defer src="overview.js?v=261215a"></script>
+  <link rel="stylesheet" href="overview.css?v=261215d">
+  <script defer src="overview.js?v=261215d"></script>
 </head>
 <body>
   <a href="#main" class="skip">跳到主要内容</a>
@@ -129,8 +129,10 @@
   <dialog id="contact" aria-labelledby="contact-title">
     <form method="dialog"><button aria-label="关闭" class="close"><svg class="icon" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button></form>
     <h2 id="contact-title">联系苗怡飞</h2>
-    <p id="address">378122428@qq.com</p>
-    <div class="actions"><button id="copy">复制邮箱</button><a class="primary" href="mailto:378122428@qq.com">写邮件</a></div>
+    <p class="contact-value"><span id="phone">18538849386</span><small>（微信同号）</small></p>
+    <div class="actions"><button data-copy="phone">复制手机号</button><a class="primary" href="tel:+8618538849386">拨打电话</a></div>
+    <p class="contact-value" id="address">378122428@qq.com</p>
+    <div class="actions"><button id="copy" data-copy="address">复制邮箱</button><a class="primary" href="mailto:378122428@qq.com">写邮件</a></div>
     <p role="status"></p>
   </dialog>
 </body>

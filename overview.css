@@ -115,7 +115,9 @@ dialog {width:min(380px,92vw);border:1px solid;padding:26px 24px 10px;border-rad
 dialog::backdrop {background:rgb(10 10 16 / 42%)}
 dialog h2 {font-size:20px}
 .close {position:absolute;right:9px;top:12px;border:0;width:44px;height:44px}
-#address {user-select:all;font-size:20px;margin:16px 0}
+.contact-value {font-size:20px;margin:16px 0 10px}
+.contact-value small {font-size:14px;color:var(--quiet)}
+#phone,#address {user-select:all}
 [role=status] {font-size:13px;color:var(--blue);margin-top:8px;min-height:22px}
 @media(max-width:1110px) {
   .shell {width:96%}
