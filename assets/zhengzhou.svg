@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" fill="none" stroke="#171719" stroke-linejoin="round" stroke-width="1.1">
+  <title>郑州 · 二七塔与千玺广场</title>
+  <defs>
+    <pattern id="windows" width="5" height="4" patternUnits="userSpaceOnUse"><path d="M1 1h2" stroke-width=".7"/></pattern>
+    <pattern id="stripes" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M2 0v5" stroke-width=".65"/></pattern>
+    <path id="roof" d="M-10 0q8 .4 10-3 2 3.4 10 3L7 2H-7ZM-6 2v4h12V2M-3 3v2m3-2v2m3-2v2" fill="white"/>
+    <g id="tree"><path fill="white" d="M0 0v-7c-9-2-2-15 0-15s9 13 0 15Z"/><path d="M0-5v-10"/></g>
+  </defs>
+  <circle cx="197" cy="43" r="25" stroke="none" fill="#002fa7"/>
+  <g stroke="#A1A5B2" stroke-width=".8">
+    <path d="M0 63h16V41h12v22h6V30h16v27h8V46h20v36h32V51h10v-8h12v19h12V37h9V25h9v37h7V49h12v15h21V54h20v8h34V28h15v34h24V44h22v18h6V33h16v24h8V40h13"/>
+    <path d="M9 19h25l8-4h26M79 11H63M115 27h20m25-13h22m90 4h24l6-4h20"/>
+  </g>
+  <g fill="white">
+    <path d="M0 82V60h23v22m6 0V47h13v35m7 0V65h29v17m22 0V41l8-5v46m12 0V58h17v24m9 0V44l17 6v32m104 0V51h14v31m5 0V33l14-6v55m19 0V55h12v27m9 0V47h12v35m2 0V63h16"/>
+    <path fill="url(#windows)" d="M3 63h17v18H3zm50 5h22v13H53zm70-7h11v20h-11zm210-11h7v31h-7z"/>
+    <path fill="url(#stripes)" d="M31 50h9v31h-9zm117-3 12 4v30h-12zm140-12 10-5v51h-10z"/>
+    <path d="M225 80c9-24 2-40 8-65h15c6 25-1 41 8 65Z"/>
+    <path d="M234 15v-4h13v4m-10-4V7h7v4m-4-4V1M233 18h15m-16 4h17m-17 4h17m-18 4h19m-19 4h19m-19 4h19m-19 4h19m-19 4h19m-19 4h19m-19 4h19m-19 4h19m-20 4h21m-22 4h23m-24 4h25m-26 4h27"/>
+    <path d="M175 78q30-3 49-15 23 6 54 7l-3 5-52 9h-48Z"/>
+    <path d="M181 80q27-3 43-13 18 5 49 6m-75 9 26-12 38 5m-50 6 12-8 18 4"/>
+    <path d="M81 82V68h15v14M84 25q4-13 5-21 1 8 5 21Z"/>
+    <g transform="translate(89 24)">
+      <use href="#roof" y="0"/><use href="#roof" y="6"/><use href="#roof" y="12"/><use href="#roof" y="18"/><use href="#roof" y="24"/><use href="#roof" y="30"/><use href="#roof" y="36"/><use href="#roof" y="42"/>
+    </g>
+    <path d="M0 83h360M0 88h72m8 0h86m25 0h60m10 0h99m-334 5h56m62 0h41m23 0h110"/>
+  </g>
+  <use href="#tree" transform="translate(18 83) scale(0.8)"/><use href="#tree" transform="translate(24 83) scale(0.6)"/><use href="#tree" transform="translate(44 83) scale(0.96)"/><use href="#tree" transform="translate(57 83) scale(0.65)"/><use href="#tree" transform="translate(71 83) scale(0.8)"/><use href="#tree" transform="translate(110 83) scale(0.6)"/><use href="#tree" transform="translate(117 83) scale(0.96)"/><use href="#tree" transform="translate(142 83) scale(0.65)"/><use href="#tree" transform="translate(152 83) scale(0.8)"/><use href="#tree" transform="translate(161 83) scale(0.6)"/><use href="#tree" transform="translate(168 83) scale(0.96)"/><use href="#tree" transform="translate(175 83) scale(0.65)"/><use href="#tree" transform="translate(279 83) scale(0.8)"/><use href="#tree" transform="translate(285 83) scale(0.6)"/><use href="#tree" transform="translate(309 83) scale(0.96)"/><use href="#tree" transform="translate(315 83) scale(0.65)"/><use href="#tree" transform="translate(324 83) scale(0.8)"/><use href="#tree" transform="translate(352 83) scale(0.6)"/>
+</svg>

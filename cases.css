@@ -1,0 +1,51 @@
+body {font-family:"Helvetica Neue",Helvetica,Arial,"PingFang SC","Microsoft YaHei",sans-serif}
+.detail.site-shell {max-width:960px}
+.detail .intro {padding:38px 0 28px}
+.detail .eyebrow {font-size:14px;color:#002fa7;letter-spacing:0;margin-bottom:12px}
+.detail h1 {font-size:clamp(29px,4.5vw,46px);letter-spacing:-.04em}
+.detail .lead {max-width:44em;margin:16px 0 0}
+.detail .detail-section {padding:26px 0}
+.detail .detail-section h2 {font-size:clamp(21px,2.4vw,25px);letter-spacing:-.025em;margin-bottom:14px}
+.detail :is(p,li) {overflow-wrap:anywhere}
+.detail .detail-section p:last-child {margin-bottom:0}
+.comparison,.facts,.answers {border:1px solid #171719;border-radius:14px;background:#fff;margin:22px 0 0;overflow:hidden;font-variant-numeric:tabular-nums}
+.facts {display:grid;grid-template-columns:repeat(3,1fr);margin:18px 0}
+.facts>div {padding:18px 20px;font-size:14px;color:#43434b}
+.facts>div+div {border-left:1px solid #c8c8d0}
+.facts b {display:block;color:#002fa7;font-size:30px;letter-spacing:-.04em;line-height:1.4}
+.comparison {padding:20px 24px}
+.comparison figcaption {font-weight:650;margin-bottom:10px}
+.comparison>div {display:grid;grid-template-columns:4em 1fr 4em;align-items:center;gap:8px}
+.comparison b {text-align:right;font-size:21px}
+.comparison>div+div b,.answers b {color:#002fa7}
+.track {background:#eeeef2;height:16px}
+.track i {display:block;height:100%;background:#51525c}
+.comparison>div+div i {background:#002fa7}
+.comparison p {font-size:14px;color:#45454b;margin-top:12px}
+.answers {margin:18px 0}
+.answers details+details {border-top:1px solid #d0d0d5}
+.answers summary {display:flex;align-items:center;gap:12px;cursor:pointer;padding:12px 16px;list-style:none;line-height:1.45}
+.answers summary::-webkit-details-marker {display:none}
+.answers summary::after {content:"";border:solid currentColor;border-width:0 1.6px 1.6px 0;width:7px;height:7px;transform:rotate(45deg);margin:0 2px 4px 0;flex-shrink:0}
+.answers details[open] summary::after {transform:rotate(225deg);margin-top:8px}
+.answers summary:focus-visible {outline-offset:-4px}
+.answers summary:hover,.answers details[open] summary {background:#f7f7f8}
+.answers summary span {font-size:13px;flex:none;margin-left:auto}
+.detail .answers p {padding:4px 16px 16px;margin:8px 0 0;font-size:15px}
+.detail .image-link {display:block;width:fit-content;max-width:100%;margin:18px 0}
+.detail .image-link img {border:1px solid #cdced5;border-radius:10px}
+.detail footer a {padding:8px 0;font-size:14px}
+@media(max-width:640px) {
+  .detail.site-shell {padding:0 18px}
+  .detail .intro,.detail .detail-section {padding:22px 0}
+  .detail .header {padding:12px 0}
+  .detail .eyebrow {font-size:12px}
+  .comparison {padding:14px;font-size:14px}
+  .comparison>div {grid-template-columns:3.5em 1fr 3.8em}
+  .comparison b {font-size:18px}
+  .facts>div {padding:10px 7px;font-size:12px;line-height:1.5}
+  .facts b {font-size:clamp(19px,5.6vw,25px);margin-bottom:3px}
+  .answers summary {font-size:14px;padding:12px 10px;gap:6px}
+  .answers summary span {font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

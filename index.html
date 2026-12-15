@@ -1,298 +1,132 @@
 <!doctype html>
 <html lang="zh-CN">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta
-      name="description"
-      content="苗怡飞的 AI 应用与全栈开发作品集：Resume Protocol、AnythingLLM 检索评测、诗词语音助手与鸿蒙应用。"
-    />
-    <meta name="theme-color" content="#f1f1f1" />
-    <title>苗怡飞 · AI 应用与全栈开发</title>
-    <link rel="canonical" href="https://myf8626-debug.github.io/" />
-    <link rel="icon" href="assets/favicon.svg" />
-    <link rel="stylesheet" href="overview.css?v=20261112-cards" />
-  </head>
-  <body>
-    <a class="skip" href="#main">跳到主要内容</a>
-    <div class="overview-shell">
-      <header class="overview-header">
-        <a class="brand" href="./">苗怡飞 <span>F1ymiao</span></a>
-        <nav aria-label="主导航">
-          <a href="#projects">作品</a
-          ><a href="updates.html" target="_blank" rel="noopener noreferrer"
-            >更新日志</a
-          ><a href="mailto:378122428@qq.com">联系我</a>
-        </nav>
-      </header>
-      <main id="main">
-        <section id="projects" aria-label="作品总览">
-          <div class="primary-grid">
-            <section
-              class="card profile-card"
-              id="about"
-              aria-labelledby="profile-title"
-            >
-              <div class="profile-top">
-                <span>郑州 · 2028 届</span><span>软件工程本科</span>
-              </div>
-              <img
-                class="avatar"
-                src="assets/miao-yifei.png"
-                alt="苗怡飞的彩色头像"
-                width="96"
-                height="128"
-              />
-              <h1 id="profile-title">苗怡飞</h1>
-              <p class="profile-direction">AI 应用与全栈开发</p>
-              <p class="profile-school">郑州轻工业大学</p>
-              <p class="profile-summary">
-                把界面、数据和模型调用<br />接成能用的产品。
-              </p>
-              <div class="profile-links">
-                <a href="https://github.com/myf8626-debug">GitHub</a
-                ><a href="mailto:378122428@qq.com">邮件联系</a>
-              </div>
-            </section>
-            <a
-              class="card main-project resume-card"
-              href="resume-protocol.html"
-              aria-label="Resume Protocol：查看项目与我的贡献"
-            >
-              <div class="card-heading">
-                <span>React · Node.js · SQLite</span
-                ><svg
-                  viewBox="0 0 24 24"
-                  width="20"
-                  height="20"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M6 18 18 6M6 6h12v12"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.5"
-                  />
-                </svg>
-              </div>
-              <h2>Resume Protocol</h2>
-              <p class="contribution">
-                我负责事实溯源、检索隔离与工具授权，让简历修改有据可查。
-              </p>
-              <div class="project-preview">
-                <img
-                  src="assets/resume-review-difference.png"
-                  alt="Resume Protocol 局部修改与差异确认，本地合成资料截图"
-                  width="1440"
-                  height="1000"
-                />
-              </div>
-              <div class="card-bottom">
-                <span>团队协作</span><span>查看详情</span>
-              </div></a
-            ><a
-              class="card main-project anything-card"
-              href="anythingllm.html"
-              aria-label="AnythingLLM：查看项目与我的贡献"
-            >
-              <div class="card-heading">
-                <span>React · Express · pgvector</span
-                ><svg
-                  viewBox="0 0 24 24"
-                  width="20"
-                  height="20"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M6 18 18 6M6 6h12v12"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.5"
-                  />
-                </svg>
-              </div>
-              <h2>AnythingLLM</h2>
-              <p class="contribution">
-                AI 辅助扩展评测界面、任务 API 与混合召回，对照每一步检索结果。
-              </p>
-              <div class="project-preview">
-                <img
-                  src="assets/anythingllm-workspace.png"
-                  alt="AnythingLLM 检索评测界面，本地合成词项基线截图"
-                  width="1440"
-                  height="1000"
-                />
-              </div>
-              <div class="card-bottom">
-                <span>开源二次开发</span><span>查看详情</span>
-              </div></a
-            >
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>苗怡飞 · AI 应用全栈开发</title>
+  <meta name="description" content="苗怡飞，郑州轻工业大学软件工程 2028 届。AI 简历助手 Resume Protocol、智启诗韵语音交互、中强智联多模态评测工具与潮向数据中台实习。">
+  <meta name="theme-color" content="#f7f7f8">
+  <link rel="canonical" href="https://myf8626-debug.github.io/">
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="overview.css?v=261215a">
+  <script defer src="overview.js?v=261215a"></script>
+</head>
+<body>
+  <a href="#main" class="skip">跳到主要内容</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path d="M9 21v-3.5c-3.8 1.2-4.1-1.8-5.7-2.5M15 21v-3.6c0-1-.2-1.6-.9-2.1 3.1-.4 6.1-1.4 6.1-6.1a4.7 4.7 0 0 0-1.4-3.4c.2-.9.2-2-.2-3.2-1.4 0-2.6.7-3.6 1.3a12.9 12.9 0 0 0-6 0c-1-.6-2.2-1.3-3.6-1.3-.4 1.2-.4 2.3-.2 3.2a4.7 4.7 0 0 0-1.4 3.4c0 4.7 3 5.7 6.1 6.1-.7.5-.9 1.1-.9 2.2"/></symbol>
+    <symbol id="award" viewBox="0 0 24 24"><path d="m8 14-2 8 6-3 6 3-2-8"/><circle cx="12" cy="8.5" r="6.5"/><circle cx="12" cy="8.5" r="3"/></symbol>
+  </svg>
+  <div class="shell">
+    <header>
+      <a class="brand" href="./" aria-label="苗怡飞的作品集首页"><svg viewBox="0 0 36 32" aria-hidden="true"><path fill="currentColor" d="M0 30V3h6L16 16 26 3h6v27h-7V15l-9 12-9-12v15Z"/><path fill="#002fa7" d="M13 2h6v6h-6Z"/></svg>F1ymiao</a>
+      <nav aria-label="主导航">
+        <a href="#projects">项目</a><a href="#experience">实习</a><a href="#more">更多作品</a>
+        <a id="updates" href="updates.html" target="_blank" rel="noopener">更新日志<svg class="icon"><use href="#arrow"/></svg></a>
+      </nav>
+    </header>
+    <main id="main">
+      <section id="projects" aria-label="个人介绍和代表项目">
+        <article class="panel identity" id="about">
+          <div class="bio">
+            <img src="assets/portrait.webp" alt="苗怡飞" width="81" height="108" fetchpriority="high">
+            <div><span class="label">郑州 · 2028 届</span>
+              <h1>苗怡飞</h1>
+              <strong>AI 应用全栈开发</strong>
+            </div>
           </div>
-          <div class="secondary-grid" aria-label="实习、作品与实践">
-            <a class="card mini-card" id="poetry" href="poetry.html">
-              <div class="mini-copy">
-                <span class="card-label">Vue 3 · Spring Boot · Python</span>
-                <h2>诗词 · 小书童</h2>
-                <p>语音对话、角色交互与状态清理。</p>
-              </div>
-              <div class="mini-image">
-                <img
-                  src="assets/poetry-companion.png"
-                  alt="团队诗词平台中的小书童语音对话"
-                  width="1440"
-                  height="1000"
-                  loading="lazy"
-                />
-              </div>
-              <span class="corner-arrow"
-                ><svg
-                  viewBox="0 0 24 24"
-                  width="20"
-                  height="20"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M6 18 18 6M6 6h12v12"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.5"
-                  /></svg></span
-            ></a>
-            <a class="card mini-card" id="internship" href="internship.html">
-              <div class="mini-copy">
-                <span class="card-label">2026.02—04 · 数据中台实习</span>
-                <h2>潮向信息科技</h2>
-                <p>跨源数据校验，用 Codex 搭建 AI 辅助审查流程。</p>
-              </div>
-              <span class="corner-arrow"
-                ><svg
-                  viewBox="0 0 24 24"
-                  width="20"
-                  height="20"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M6 18 18 6M6 6h12v12"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.5"
-                  /></svg></span
-            ></a>
-            <a class="card mini-card" id="practice" href="hackathon.html">
-              <div class="mini-copy">
-                <span class="card-label">郑州轻工业大学站</span>
-                <h2>中源黑客松</h2>
-                <p>组织者之一 · 中源 AINative Club 会员。</p>
-              </div>
-              <div class="mini-image">
-                <img
-                  src="assets/hackathon-group.jpg"
-                  alt="中源黑客松郑轻站活动现场合影"
-                  width="1440"
-                  height="1000"
-                  loading="lazy"
-                />
-              </div>
-              <span class="corner-arrow"
-                ><svg
-                  viewBox="0 0 24 24"
-                  width="20"
-                  height="20"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M6 18 18 6M6 6h12v12"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.5"
-                  /></svg></span
-            ></a>
-            <a
-              class="card mini-card phone-mini"
-              id="greenmate"
-              href="greenmate.html"
-            >
-              <div class="mini-copy">
-                <span class="card-label">HarmonyOS · ArkTS · ArkUI</span>
-                <h2>GreenMate</h2>
-                <p>低碳记录、统计反馈与原生界面。</p>
-              </div>
-              <div class="mini-image">
-                <img
-                  src="assets/greenmate-home.jpg"
-                  alt="GreenMate 首页原生 Previewer 截图"
-                  width="1440"
-                  height="1000"
-                  loading="lazy"
-                />
-              </div>
-              <span class="corner-arrow"
-                ><svg
-                  viewBox="0 0 24 24"
-                  width="20"
-                  height="20"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M6 18 18 6M6 6h12v12"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.5"
-                  /></svg></span
-            ></a>
-            <a class="card mini-card" id="thesis" href="work.html#case-thesis">
-              <div class="mini-copy">
-                <span class="card-label">Python</span>
-                <h2>draft-thesis-docx</h2>
-                <p>依据学校规范，用脚本检查模板与引用。</p>
-              </div>
-              <span class="corner-arrow"
-                ><svg
-                  viewBox="0 0 24 24"
-                  width="20"
-                  height="20"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M6 18 18 6M6 6h12v12"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.5"
-                  /></svg></span
-            ></a>
-            <a class="card mini-card" id="cloud" href="work.html#case-cloud">
-              <div class="mini-copy">
-                <span class="card-label">Vue 3</span>
-                <h2>云栈 · 智能云盘</h2>
-                <p>参与文件操作、上传状态与接口联调。</p>
-              </div>
-              <span class="corner-arrow"
-                ><svg
-                  viewBox="0 0 24 24"
-                  width="20"
-                  height="20"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M6 18 18 6M6 6h12v12"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.5"
-                  /></svg></span
-            ></a>
+          <p class="school">郑州轻工业大学 · 软件工程本科</p>
+          <a class="current" id="brief-work" href="zhongqiang.html">北京中强智联科技 · AI 研发实习<svg class="icon"><use href="#arrow"/></svg></a>
+          <p class="statement">我做 AI 检索和语音交互，也写评测工具，找出模型在哪一步出错。</p>
+          <img class="city" src="assets/zhengzhou.svg" alt="郑州天际线插画" width="360" height="96">
+          <div class="actions">
+            <a href="https://github.com/myf8626-debug"><svg class="icon"><use href="#github"/></svg>GitHub</a>
+            <a class="primary" data-contact href="mailto:378122428@qq.com"><svg class="icon"><use href="#mail"/></svg>联系我</a>
           </div>
-        </section>
-      </main>
-      <footer class="overview-footer">
-        <span>苗怡飞 / 2026</span><span>经历、项目分工与验证记录见详情页</span
-        ><a
-          id="updates"
-          href="updates.html"
-          target="_blank"
-          rel="noopener noreferrer"
-          >更新日志</a
-        ><a href="DESIGN_SOURCES.md">设计与素材来源</a>
-      </footer>
-    </div>
-  </body>
+        </article>
+        <a class="panel feature" id="resume" href="resume-protocol.html">
+          <div class="eyeline">React · Node.js · SQLite · E5<svg class="icon"><use href="#arrow"/></svg></div>
+          <h2>Resume Protocol</h2>
+          <p>我为 AI 简历助手开发候选人知识库和工具授权功能，让用户能对照原文核实修改建议。</p>
+          <div class="matrix">
+            <div class="key">6 道合成检索题<span>每格代表一道题</span></div>
+            <div class="trial"><span>关键词首位</span><span aria-hidden="true" class="cells"><i class="hit"></i><i></i><i></i><i></i><i></i><i></i></span><b>1/6</b></div>
+            <div class="trial"><span>混合检索首位</span><span aria-hidden="true" class="cells"><i class="hit"></i><i class="hit"></i><i></i><i></i><i></i><i class="hit"></i></span><b>3/6</b></div>
+            <div class="trial"><span>混合检索前三</span><span aria-hidden="true" class="cells"><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i><i class="hit"></i></span><b>6/6</b></div>
+          </div>
+          <div class="tail"><span>团队项目 · 检索与权限</span><strong>看逐题结果</strong></div>
+        </a>
+        <a class="panel feature" id="poetry" href="poetry.html">
+          <div class="eyeline">Vue 3 · Spring Boot · SenseVoice<svg class="icon"><use href="#arrow"/></svg></div>
+          <h2>智启诗韵</h2>
+          <p>古诗词学习平台。我负责小书童的语音对话和角色交互，让用户能开口问诗、听回答，随时停止对话。</p>
+          <div class="landscape"><img src="assets/poetry-preview.webp" width="920" height="638" alt="智启诗韵的山水界面与小书童对话窗口"></div>
+          <div class="tail"><span>团队项目 · 语音交互</span><strong>看交互细节</strong></div>
+        </a>
+      </section>
+      <section id="experience" aria-labelledby="exp-title">
+        <h2 class="rule" id="exp-title">实习经历</h2>
+        <div class="jobs">
+          <a id="zhongqiang" class="panel job featured-job" href="zhongqiang.html">
+            <div class="eyeline">2026.11 – 2027.01（预计） · AI 研发实习生<svg class="icon"><use href="#arrow"/></svg></div>
+            <div class="job-body">
+              <div><h3>北京中强智联科技</h3>
+                <p>用 Python 开发语音预标与对分工具，参与大模型评测平台开发。</p>
+              </div>
+              <div class="score">
+                <div>46.9% <svg class="icon"><use href="#arrow"/></svg> <b>85%</b></div>
+                <span>同批测试 · 四类语音字段匹配率</span>
+              </div>
+            </div>
+          </a>
+          <a id="internship" class="panel job" href="internship.html">
+            <div class="eyeline">2026.02 – 04 · 数据中台实习生<svg class="icon"><use href="#arrow"/></svg></div>
+            <h3>上海潮向信息科技</h3>
+            <p>搭建 AI 辅助审查流程，标出商品和门店数据中的来源冲突，交给人工复核。</p>
+          </a>
+        </div>
+      </section>
+      <section id="more" aria-labelledby="more-title">
+        <h2 class="rule" id="more-title">更多作品与实践</h2>
+        <div class="others">
+          <a class="panel item" id="anything" href="anythingllm.html">
+            <div class="eyeline">React · pgvector<svg class="icon"><use href="#arrow"/></svg></div>
+            <h3>AnythingLLM</h3><p>对比召回和重排结果</p>
+          </a>
+          <a class="panel item" id="thesis" href="work.html#case-thesis">
+            <div class="eyeline">Python · XML<svg class="icon"><use href="#arrow"/></svg></div>
+            <h3>draft-thesis-docx</h3><p>检查论文模板与引用</p>
+          </a>
+          <a class="panel item" id="greenmate" href="greenmate.html">
+            <div class="eyeline">ArkTS · ArkUI<svg class="icon"><use href="#arrow"/></svg></div>
+            <img src="assets/greenmate-preview.webp" alt="" width="38" height="76" loading="lazy">
+            <h3>GreenMate</h3><p>鸿蒙低碳记录</p>
+          </a>
+          <a class="panel item" id="cloud" href="work.html#case-cloud">
+            <div class="eyeline">Vue 3<svg class="icon"><use href="#arrow"/></svg></div>
+            <h3>云栈 · 智能云盘</h3><p>文件上传与状态反馈</p>
+          </a>
+          <a class="panel item" id="practice" href="hackathon.html">
+            <div class="eyeline">郑州轻工业大学站<svg class="icon"><use href="#arrow"/></svg></div>
+            <img src="assets/hackathon-preview.webp" alt="" width="68" height="52" loading="lazy">
+            <h3>中源黑客松</h3><p>活动组织者之一</p>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div><svg class="icon"><use href="#award"/></svg>AI 传智杯省级一等奖<span>河南省鸿蒙大赛省奖</span></div>
+      <a href="verification.html">项目验证记录</a><a href="DESIGN_SOURCES.md">设计与素材来源</a>
+    </footer>
+  </div>
+  <dialog id="contact" aria-labelledby="contact-title">
+    <form method="dialog"><button aria-label="关闭" class="close"><svg class="icon" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button></form>
+    <h2 id="contact-title">联系苗怡飞</h2>
+    <p id="address">378122428@qq.com</p>
+    <div class="actions"><button id="copy">复制邮箱</button><a class="primary" href="mailto:378122428@qq.com">写邮件</a></div>
+    <p role="status"></p>
+  </dialog>
+</body>
 </html>

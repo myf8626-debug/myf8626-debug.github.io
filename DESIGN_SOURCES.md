@@ -1,8 +1,8 @@
 # 设计与素材来源
 
-2026-11-12 首页按用户要求改为黑白描边卡片：中间个人卡，左右重点项目，后续作品、现场实践也使用独立卡片。首页仅保留简短贡献与缩略图，完整图文进入详情页；黑客松独立为 hackathon.html。采用白底、黑色边框、圆角和轻微错位阴影，保留真实彩色截图。参考 [Kamiyd](https://kamiyd.com/) 简短自述、项目优先的信息组织；没有复制其代码、个人经历或项目素材。使用 frontend-design / ui-ux-pro-max 技能校验排版与响应式，原生 HTML/CSS/JavaScript，无新增运行时依赖。
+2026-12-15 首页采用黑白线条、蓝色重点和三列网格，展示 Resume Protocol、个人介绍和智启诗韵。郑州天际线为本站绘制的 SVG。六题矩阵来自 evidence/vector-retrieval.json。实习页使用本人提供的汇总数据，未公开内部原始材料。首页 WebP 缩略图由原有照片和项目截图压缩生成。
 
-首页重点展示 Resume Protocol 与 AnythingLLM，再展示诗词语音模块、GreenMate 的前端风格和黑客松现场。每项注明个人贡献、上游与验证环境。
+此前参考 [Kamiyd](https://kamiyd.com/) 的简短自述和项目优先的信息组织。
 
 ## 图片
 

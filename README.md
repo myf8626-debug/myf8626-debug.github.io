@@ -8,8 +8,9 @@
 
 - index.html / overview.css：紧凑的黑白卡片首页，个人介绍居中，重点项目两侧排列，点击卡片进入详情。
 - portfolio.css / cards.css / portfolio.js：详情页、更新日志样式与图片放大。
-- resume-protocol.html / anythingllm.html：重点项目、个人贡献与验证边界。
+- resume-protocol.html / poetry.html / anythingllm.html：重点项目、个人贡献与验证边界。
 - poetry.html / greenmate.html：诗词语音模块与鸿蒙原生界面。
+- zhongqiang.html：北京中强智联科技 AI 研发实习与同批语音评测结果。
 - internship.html：潮向信息科技数据中台实习与 AI 辅助审查流程。
 - hackathon.html：活动组织、社群身份、现场照片与活动指南。
 - work.html / verification.html：既有完整复盘和验证记录。

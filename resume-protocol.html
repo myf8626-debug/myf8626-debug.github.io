@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta
       name="description"
-      content="苗怡飞的作品集：Resume Protocol 候选人知识库与工具授权、AnythingLLM 检索评测、小书童语音陪伴、GreenMate 鸿蒙应用与中源黑客松。"
+      content="Resume Protocol 团队项目。我的工作涉及候选人知识库、检索隔离和工具授权。可逐题检查关键词与混合检索结果。"
     />
     <meta name="theme-color" content="#f7f7f8" />
     <title>Resume Protocol — 苗怡飞</title>
@@ -15,26 +15,42 @@
     />
     <link rel="icon" href="assets/favicon.svg" />
     <link rel="stylesheet" href="portfolio.css?v=20261112" />
+    <link rel="stylesheet" href="cases.css?v=261215a" />
     <script defer src="portfolio.js?v=20261112"></script>
   </head>
   <body>
     <div class="site-shell detail">
       <header class="header">
         <a class="brand" href="./">苗怡飞</a>
-        <nav><a href="./#projects">返回作品</a></nav>
+        <nav><a href="./#resume">返回作品</a></nav>
       </header>
       <main>
         <section class="intro">
-          <p class="eyebrow">团队协作 · 我的贡献与 AI 辅助扩展</p>
+          <p class="eyebrow">团队项目 · React / Node.js / SQLite / E5</p>
           <h1>Resume Protocol</h1>
-          <p class="lead">让简历修改有原文依据，确认后再保存。</p>
+          <p class="lead">把简历和岗位要求交给 AI 后，怎样防止它把岗位要求写成你做过的事？我负责候选人知识库、检索隔离和工具授权。修改前，用户能看到建议对应的原文，再决定是否接受。</p>
+        </section>
+        <section class="detail-section" id="retrieval">
+          <h2>同样 6 道题，哪种方法更容易找到原文？</h2>
+          <p>我用 6 道合成问题对照关键词检索和混合检索。混合检索把 E5 向量检索与关键词检索的结果按排名融合。以下数据只衡量这组开发样例中的资料命中情况。</p>
+          <div class="facts">
+            <div><b>1/6</b>关键词首位命中</div>
+            <div><b>3/6</b>混合检索首位命中</div>
+            <div><b>6/6</b>混合检索前三命中</div>
+          </div>
+          <div class="answers" aria-label="逐题展开，对比两种检索结果">
+            <details><summary>怎样让 SQL 执行更快？<span>首位命中</span></summary><p>两种检索都把 SQL 资料排在第一位。</p></details>
+            <details><summary>有哪些浏览器界面的开发经验？<span><b>升至首位</b></span></summary><p>关键词检索没有返回首条结果。混合检索将界面开发资料排在第一位。</p></details>
+            <details><summary>如何保证不同租户的数据互不泄露？<span>前三命中</span></summary><p>预期命中权限隔离资料。两种检索都把重试相关资料排在首位，混合检索的前三条里包含目标资料。</p></details>
+            <details><summary>能否识别论文封面被意外修改？<span>前三命中</span></summary><p>关键词检索没有返回首条结果。混合检索把重试相关资料排在首位，但在前三条找到了文档检查资料。</p></details>
+            <details><summary>弱网情况下传输大文件如何恢复？<span>前三命中</span></summary><p>两种检索都把界面开发资料排在第一位。目标是传输重试资料，混合检索在前三条命中。</p></details>
+            <details><summary>做过哪些模型质量检验工作？<span><b>升至首位</b></span></summary><p>关键词检索没有返回首条结果。混合检索将模型评测资料排在第一位。</p></details>
+          </div>
+          <a class="text-link" href="evidence/vector-retrieval.json">查看原始检索记录</a>
         </section>
         <section class="detail-section">
-          <h2>要解决什么</h2>
-          <p>
-            候选人上传的经历、JD
-            的要求和助手生成的建议，很容易在对话中混在一起。这个项目把候选人事实单独保存，要求生成内容能回到原始资料核对。
-          </p>
+          <h2>一条修改建议怎么核对</h2>
+          <p>在这个合成示例里，助手给“使用 React 开发文件列表”加上了“完善错误提示”。用户可以展开原文检查这句补充是否有依据，也可以直接放弃修改。</p>
           <a
             class="image-link"
             href="assets/resume-review-difference.png"
@@ -66,8 +82,7 @@
             </li>
           </ul>
           <p>
-            这是团队项目；我的核心职责是知识库与工具授权，后续界面和检索扩展主要使用
-            AI 辅助实现。
+            我在 AI 辅助下继续扩展了检索和简历编辑界面。
           </p>
         </section>
         <section class="detail-section">
@@ -97,7 +112,7 @@
         <section class="detail-section">
           <h2>验证到哪里</h2>
           <p>
-            已有本地流程与真实模型调用记录，使用合成候选人资料。原样式导出验证针对一份简单
+            在本地用真实模型跑通 3 组合成材料的上传、生成、保存和导出，自动处理耗时中位数为 61 秒。原样式导出验证针对一份简单
             DOCX，不能推论所有复杂模板都能保留；PDF 原样式编辑尚未实现。
           </p>
           <div class="project-links">
@@ -158,7 +173,7 @@
         </section>
       </main>
       <footer>
-        <a href="./#projects">返回作品集</a><span>苗怡飞 / 2026</span>
+        <a href="./#resume">返回作品集</a><span>苗怡飞 / 2026</span>
       </footer>
     </div>
     <dialog id="image-viewer" aria-label="查看项目原图">
