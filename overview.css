@@ -29,7 +29,7 @@ button {background:white;font:inherit;cursor:pointer}
 .symbols {position:absolute;width:0;height:0}
 .icon {width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
 .shell {width:min(1296px,94%);margin:0 auto}
-header,nav,nav a,.brand,footer,footer div,.eyeline,.tail,.key,.rule,.actions,.actions>* {display:flex;align-items:center}
+header,nav,nav a,.brand,footer,.eyeline,.tail,.key,.rule,.actions,.actions>* {display:flex;align-items:center}
 header {justify-content:space-between;padding:10px 0}
 .brand {font-size:22px;letter-spacing:-1px;font-weight:750;gap:9px}
 .brand svg {width:33px}
@@ -108,9 +108,12 @@ h1 {font-size:clamp(28px,2.5vw,38px);margin:5px 0}
 #greenmate img {height:62px;width:34px;object-position:top}
 #practice img {width:30%;max-width:74px}
 footer {margin:10px 0 0;padding:8px 0 12px;gap:22px}
-footer div {gap:8px;margin-right:auto}
-footer span {border-left:1px solid #b9bac1;margin-left:6px;padding-left:14px}
-footer a {padding:5px 0}
+.honors {display:grid;grid-template-columns:auto 1fr;gap:5px 16px;margin:0 auto 0 0}
+.honors dt {display:flex;align-items:center;gap:7px;color:var(--ink);font-weight:600;align-self:start}
+.honors dd {margin:0;display:flex;flex-wrap:wrap;gap:4px 0}
+.honors span {white-space:nowrap}
+.honors span+span {border-left:1px solid #b9bac1;margin-left:12px;padding-left:12px}
+footer a {padding:5px 0;white-space:nowrap}
 dialog {width:min(380px,92vw);border:1px solid;padding:26px 24px 10px;border-radius:15px}
 dialog::backdrop {background:rgb(10 10 16 / 42%)}
 dialog h2 {font-size:20px}
@@ -142,6 +145,15 @@ dialog h2 {font-size:20px}
   .item {grid-column:span 2;padding:15px}
   .item:nth-last-child(-n+2) {grid-column:span 3}
   footer {flex-wrap:wrap;gap:10px 16px}
+  .honors {flex-basis:100%}
+}
+@media(min-width:681px) and (max-width:819px) {
+  .honors dd:first-of-type {display:grid;grid-template-columns:auto 1fr}
+  .honors dd:first-of-type span:nth-child(odd) {border:0;padding:0;margin:0}
+}
+@media(min-width:961px) and (max-width:1060px) {
+  footer {gap:14px;font-size:12px}
+  .honors span+span {padding-left:8px;margin-left:8px}
 }
 @media(max-width:680px) {
   .shell {width:auto;margin:0 15px}
@@ -174,8 +186,9 @@ dialog h2 {font-size:20px}
   #greenmate img {display:none}
   .rule {margin:20px 0 12px}
   footer {margin-top:15px;font-size:12px}
-  footer div {flex-basis:100%;flex-wrap:wrap;gap:4px}
-  footer span {padding-left:8px}
+  .honors {gap:10px 14px}
+  .honors dd:first-of-type {flex-direction:column}
+  .honors dd:first-of-type span {border:0;padding:0;margin:0}
   footer a {padding:12px 0}
 }
 @media(max-width:370px) {
