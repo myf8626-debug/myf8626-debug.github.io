@@ -50,7 +50,7 @@ nav a:hover,footer a:hover {color:var(--blue);text-decoration:underline;text-und
   transition:transform .18s ease,border-color .18s ease;
   overflow-wrap:anywhere;
 }
-.eyeline,.tail,.label,.key,.score span,footer {font-size:13px;color:var(--quiet)}
+.eyeline,.tail,.label,.key,footer {font-size:13px;color:var(--quiet)}
 .eyeline,.tail,.key {justify-content:space-between;gap:5px}
 .eyeline .icon {color:var(--ink);transition:transform .2s ease}
 .eyeline {line-height:1.35}
@@ -93,15 +93,10 @@ h1 {font-size:clamp(28px,2.5vw,38px);margin:5px 0}
 .tail strong {color:var(--ink);font-weight:500;text-decoration:underline;text-underline-offset:4px}
 .rule {font-size:16px;letter-spacing:.01em;gap:16px;margin:clamp(15px,2vh,20px) 0 12px}
 .rule::after {content:"";height:1px;background:#bbbcc4;flex:1}
-.jobs {grid-template-columns:2.04fr 1fr}
+.jobs {grid-template-columns:repeat(2,minmax(0,1fr))}
 .job {padding-block:17px}
-.job-body {display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:20px;flex:1}
 .job h3 {font-size:22px;margin:10px 0 6px}
 .job p,.item p {text-wrap:pretty;font-size:14px;color:var(--quiet)}
-.score {border-left:1px solid #cdced2;padding-left:clamp(18px,2.4vw,36px)}
-.score div {display:flex;align-items:center;font-weight:500;font-size:clamp(27px,2.65vw,40px);letter-spacing:-.055em;line-height:1.26;gap:.37em}
-.score b {color:var(--blue)}
-.score .icon {transform:rotate(45deg);width:.83em;height:.83em;stroke-width:1.25}
 .others {grid-template-columns:repeat(5,1fr)}
 .item {position:relative;padding:16px}
 .item h3 {font-size:clamp(16px,1.45vw,21px);margin:13px 0 4px}
@@ -127,8 +122,6 @@ dialog h2 {font-size:20px}
   .bio {gap:12px}
   .matrix {padding:11px}
   .trial {gap:6px}
-  .score {padding-left:16px}
-  .job-body {gap:12px}
 }
 @media(max-width:960px) {
   .shell {width:94%}
@@ -141,10 +134,6 @@ dialog h2 {font-size:20px}
   .city {display:none}
   .statement {grid-column:2;grid-row:1 / 3}
   .identity .actions {grid-column:2;grid-row:3}
-  .jobs {grid-template-columns:1.35fr 1fr}
-  .job-body {display:block}
-  .score {margin-top:10px;border:0;padding:0;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-  .score div {font-size:24px}
   .others {grid-template-columns:repeat(6,1fr)}
   .item {grid-column:span 2;padding:15px}
   .item:nth-last-child(-n+2) {grid-column:span 3}
@@ -174,9 +163,7 @@ dialog h2 {font-size:20px}
   .feature h2 {margin:10px 0 7px}
   .matrix,.landscape {height:145px}
   .tail {padding-top:10px}
-  .job-body {display:block}
   .job h3 {font-size:20px}
-  .score div {font-size:26px}
   .others {grid-template-columns:repeat(2,minmax(0,1fr))}
   .others .item {grid-column:span 1;padding:13px 10px}
   .others .item:last-child {grid-column:span 2}
@@ -215,13 +202,6 @@ dialog h2 {font-size:20px}
   .item img {bottom:11px}
   #greenmate img {height:53px;width:28px}
   footer {margin-top:6px;padding-block:4px}
-}
-@media(min-width:681px) and (max-width:740px) {
-  .score {display:block}
-  .score span {font-size:12px}
-}
-@media(min-width:961px) {
-  .job-body>div:first-child {align-self:start}
 }
 .panel:target,section:target>.rule,.shell:has(#experience:target) nav a[href="#experience"],
 .shell:has(#more:target) nav a[href="#more"],.shell:has(#projects:target) nav a[href="#projects"] {color:var(--blue)}
