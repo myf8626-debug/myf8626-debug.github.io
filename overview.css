@@ -187,8 +187,8 @@ dialog h2 {font-size:20px}
   .rule {margin:20px 0 12px}
   footer {margin-top:15px;font-size:12px}
   .honors {gap:10px 14px}
-  .honors dd:first-of-type {flex-direction:column}
-  .honors dd:first-of-type span {border:0;padding:0;margin:0}
+  .honors dd {flex-direction:column}
+  .honors dd span {border:0;padding:0;margin:0}
   footer a {padding:12px 0}
 }
 @media(max-width:370px) {
